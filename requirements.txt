@@ -1,0 +1,9 @@
+ultralytics
+
+opencv-python
+
+matplotlib
+
+Pillow
+
+numpy
